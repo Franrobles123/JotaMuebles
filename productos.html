@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Hermanos Jota</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/logo.svg">
+    <script src="script.js" defer></script>
+    
+</head>
+<body>
+    <header>
+        <img src="img/logo.svg" alt="Hermanos Jota" class="logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="active">Productos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   <main id="productos-page">
+     <h1 class="text-center mb-4" font-family: 'Playfair Display', serif; color:#A0522D;>Nuestros Productos</h1>
+
+     <div class="mb-4 text-center">
+        <input type="text" id="buscador" class="form-control mx-auto" placeholder="Buscar producto...">
+     </div>
+
+     <div id="lista-productos"></div>
+
+     <div class="text-center">
+        <button id="btn-cargar">Cargar más</button>
+     </div>
+   </main>
+
+   
+    <footer class="ln-footer-home lay-container flex flex-column">
+        <div class="d-flex flex-row redes-container">
+        <ul class="lista-footer">
+            <li><p class="mail-footer"><b>Email general:</b> info@hermanosjota.com.ar</p></li>
+
+            <li><p class="mail-footer"><b>Ventas:</b> ventas@hermanosjota.com.ar</p></li>
+        </ul>
+        <ul class="lista-footer">
+            <li><img class="fotoRed" src="img/instagram.png" alt = "logo de instagram"><a href="https://alt-5a31a0302d72d.blackboard.com/bbcswebdav/pid-982156-dt-content-rid-14612411_1/courses/FSD.00-43441/Instagram%20copy/index.html?one_hash=8F968EA88EAB413A0DB06B8810AB3B12&f_hash=94CC71C6ADD9C58B88AF221BA8DC16E3" target="_blank" rel="noopener" class="redes"> <b>Instagram</b> </a></li>
+            <li><img class="fotoRed" src="img/whatsapp.png" alt = "logo de Whatsapp"><a href="wa.link/tah7ex" target="_blank" rel="noopener" class="redes"> <b>Whatsapp</b> </a></li>
+        </ul>
+        
+        </div>
+        <div class="d-flex flex-row copyright">
+            <p><b>© 2025 Hermanos Jota.</b> Todos los derechos reservados. Este manual es propiedad de Hermanos Jota Muebles.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
